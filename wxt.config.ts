@@ -7,8 +7,25 @@ export default defineConfig({
   modules: ['@wxt-dev/module-solid'],
   manifest: {
     name: 'Watch Better',
-    description: 'Per-channel playback speed for YouTube with smart music detection',
-    permissions: ['storage', 'tabs'],
+    description:
+      'Per-channel playback speed for YouTube with smart music detection',
+    permissions: ['storage', 'tabs', 'scripting'],
+    content_scripts: [
+      {
+        matches: ['*://*.youtube.com/*'],
+        js: ['content-scripts/content.js'],
+        run_at: 'document_idle',
+      },
+    ],
+    web_accessible_resources: [
+      {
+        resources: ['watch-better__inject-youtube.js'],
+        matches: ['*://*.youtube.com/*'],
+      },
+    ],
+    externally_connectable: {
+      matches: ['*://*.youtube.com/*'],
+    },
   },
   vite: () => ({
     plugins: [
