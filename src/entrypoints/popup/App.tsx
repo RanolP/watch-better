@@ -1,6 +1,5 @@
 import { createSignal, onMount, For } from 'solid-js';
 import { styled, css } from '@pigment-css/react';
-import './App.css';
 
 interface ChannelSpeed {
   channel: string;

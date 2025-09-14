@@ -1,6 +1,10 @@
 import { render } from 'solid-js/web';
-
-import './style.css';
 import App from './App';
+import GlobalStyles from './GlobalStyles';
 
-render(() => <App />, document.getElementById('root')!);
+render(() => (
+  <>
+    <GlobalStyles />
+    <App />
+  </>
+), document.getElementById('root')!);
