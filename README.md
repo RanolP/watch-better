@@ -5,15 +5,19 @@
 ## ✨ Features
 
 ### 🎵 Smart Per-Channel Playback Speed
+- **Seamless YouTube Integration** - Native-looking overlay shows current channel speed directly on the video player
 - **Customize playback speed per YouTube channel** - Set your preferred speed for each content creator
+- **Quick Controls** - Adjust speed with +/- buttons or preset speeds (0.75x to 2x) right from the video
 - **Automatic music detection** - Music content always plays at 1.0x to preserve audio quality
 - **Smart detection** includes:
   - Music category videos
   - Official music videos & audio tracks
   - VEVO and music channels
   - Videos with music-related titles
-- **Easy management** - Add, edit, or remove channel speeds through the extension popup
-- **Instant apply** - Changes take effect immediately on page reload
+- **Two ways to manage**:
+  - **In-video overlay** - Hover to see quick controls and presets
+  - **Extension popup** - Manage all channel speeds in one place
+- **Instant apply** - Changes take effect immediately without page reload
 
 ## 🚀 Quick Start
 
